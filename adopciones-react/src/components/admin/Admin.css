@@ -1,0 +1,503 @@
+.admin-dashboard {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.admin-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.admin-header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.admin-header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Navegación del admin */
+.admin-nav {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.admin-nav button {
+    flex: 1;
+    padding: 15px 20px;
+    background: #f5f5f5;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.admin-nav button:hover {
+    background: #e0e0e0;
+}
+
+.admin-nav button.activo {
+    background: #667eea;
+    color: white;
+}
+
+/* Estadísticas */
+.estadisticas-admin {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.estadisticas-admin h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.stats-section {
+    margin-bottom: 40px;
+}
+
+.stats-section h3 {
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card-admin {
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: transform 0.3s;
+}
+
+.stat-card-admin:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card-admin.total {
+    border-left: 4px solid #667eea;
+}
+
+.stat-card-admin.activos {
+    border-left: 4px solid #4caf50;
+}
+
+.stat-card-admin.adoptantes {
+    border-left: 4px solid #2196f3;
+}
+
+.stat-card-admin.refugios {
+    border-left: 4px solid #ff9800;
+}
+
+.stat-card-admin.nuevos {
+    border-left: 4px solid #9c27b0;
+}
+
+.stat-card-admin.disponibles {
+    border-left: 4px solid #4caf50;
+}
+
+.stat-card-admin.reservadas {
+    border-left: 4px solid #ff9800;
+}
+
+.stat-card-admin.adoptadas {
+    border-left: 4px solid #2196f3;
+}
+
+.stat-card-admin.pendientes {
+    border-left: 4px solid #f44336;
+}
+
+.stat-icon {
+    font-size: 36px;
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-numero {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Refugios activos */
+.refugios-activos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.refugio-activo-card {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.posicion {
+    font-size: 24px;
+    font-weight: bold;
+    color: #667eea;
+    min-width: 40px;
+}
+
+.refugio-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.refugio-info strong {
+    font-size: 16px;
+    color: #333;
+}
+
+.refugio-info small {
+    color: #888;
+    font-size: 13px;
+}
+
+.refugio-count {
+    font-size: 18px;
+    font-weight: 600;
+    color: #667eea;
+}
+
+/* Gestión de usuarios */
+.gestion-usuarios {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.gestion-usuarios h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.filtros-admin {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filtros-admin input,
+.filtros-admin select {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.filtros-admin input:focus,
+.filtros-admin select:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.btn-buscar {
+    padding: 12px 30px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-buscar:hover {
+    background: #5568d3;
+}
+
+.tabla-usuarios-admin {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.usuario-card-admin {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+    align-items: center;
+}
+
+.usuario-info h4 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.usuario-email {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.usuario-badges {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.badge-rol,
+.badge-estado {
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.badge-rol.adoptante {
+    background: #e3f2fd;
+    color: #2196f3;
+}
+
+.badge-rol.refugio {
+    background: #fff3e0;
+    color: #ff9800;
+}
+
+.badge-rol.administrador {
+    background: #f3e5f5;
+    color: #9c27b0;
+}
+
+.badge-estado.activo {
+    background: #e8f5e9;
+    color: #4caf50;
+}
+
+.badge-estado.inactivo {
+    background: #ffebee;
+    color: #f44336;
+}
+
+.usuario-ubicacion {
+    color: #888;
+    font-size: 13px;
+}
+
+.usuario-acciones {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-accion.activar {
+    background: #4caf50;
+    color: white;
+}
+
+.btn-accion.activar:hover {
+    background: #45a049;
+}
+
+.btn-accion.desactivar {
+    background: #ff9800;
+    color: white;
+}
+
+.btn-accion.desactivar:hover {
+    background: #f57c00;
+}
+
+/* Moderación de mascotas */
+.moderacion-mascotas {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.moderacion-mascotas h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.no-pendientes {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.no-pendientes h3 {
+    font-size: 24px;
+    color: #4caf50;
+    margin-bottom: 10px;
+}
+
+.no-pendientes p {
+    color: #666;
+}
+
+.mascotas-pendientes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.mascota-pendiente-card {
+    background: #f9f9f9;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.mascota-pendiente-card:hover {
+    transform: translateY(-5px);
+}
+
+.mascota-pendiente-card .mascota-imagen {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.mascota-pendiente-card .mascota-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mascota-pendiente-card .mascota-info {
+    padding: 15px;
+}
+
+.mascota-pendiente-card h4 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.mascota-pendiente-card p {
+    color: #666;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.mascota-refugio {
+    color: #667eea !important;
+    font-weight: 600;
+}
+
+.mascota-descripcion-corta {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.mascota-acciones-moderacion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 15px;
+}
+
+.btn-aprobar,
+.btn-rechazar {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-aprobar {
+    background: #4caf50;
+    color: white;
+}
+
+.btn-aprobar:hover {
+    background: #45a049;
+}
+
+.btn-rechazar {
+    background: #f44336;
+    color: white;
+}
+
+.btn-rechazar:hover {
+    background: #d32f2f;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filtros-admin {
+        grid-template-columns: 1fr;
+    }
+
+    .usuario-card-admin {
+        grid-template-columns: 1fr;
+    }
+
+    .usuario-acciones {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-nav {
+        flex-direction: column;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mascotas-pendientes-grid {
+        grid-template-columns: 1fr;
+    }
+}
